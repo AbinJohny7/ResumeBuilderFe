@@ -1,5 +1,5 @@
 import axiosConfig from "./axiosConfig";
-import { Baseurl } from "./baseURL";
+import { Baseurl } from "./baseUrl1";
 
  export const addResume=async(reqBody)=>{
    return await axiosConfig('post',`${Baseurl}/resumeData`,reqBody)
@@ -14,5 +14,4 @@ export const deleteResume=async (id) => {
 }
 
 export const editResume=async (id,reqBody) => {
-  return await axiosConfig('put',`${Baseurl}/resumeData/${id}`,reqBody)
-}
+  return await axiosConfig('put',`${Baseurl}/res
